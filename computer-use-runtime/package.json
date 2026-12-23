@@ -43,7 +43,7 @@
     "@modelcontextprotocol/sdk": "1.31.0",
     "@sinclair/typebox": "0.34.52",
     "ajv": "8.20.0",
-    "fastify": "5.12.5",
+    "fastify": "5.12.6",
     "onnxruntime-node": "1.30.0",
     "playwright": "1.63.0",
     "vue": "3.5.43",
